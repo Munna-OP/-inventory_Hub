@@ -1,0 +1,21 @@
+{
+  "name": "inventoryhub-server",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "make-admin": "node src/scripts/makeAdmin.js",
+    "import-fakestore": "node src/scripts/importFakeStore.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.4",
+    "zod": "^4.3.5"
+  }
+}
