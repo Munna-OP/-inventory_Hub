@@ -17,8 +17,8 @@ This repository (InventoryHub) contains the frontend (React + Vite) and a simple
 1. Clone the repo and install dependencies:
 
 ```bash
-git clone https://github.com/DebaA17/inventoryHub.git
-cd inventoryHub
+git clone https://github.com/DebaA17/inventory_Hub.git
+cd inventory_Hub
 pnpm install
 ```
 
